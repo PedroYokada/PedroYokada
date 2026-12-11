@@ -11,12 +11,20 @@
 
 Professor e Coordenador de Tecnologia no curso técnico de Desenvolvimento de Sistemas da **EE Major Telmo Coelho Filho**.
 
+Formado em Análise e Desenvolvimento de Sistemas e estudante de Design de Mídias Digitais.
+
 Minha trajetória integra desenvolvimento de software, design digital e educação tecnológica, com foco em Front-End, UI/UX e acessibilidade.
 
 ## 🎓 Formação acadêmica
 
-**Design de Mídias Digitais — Fatec Barueri**
+### Análise e Desenvolvimento de Sistemas
 
+- Universidade Cidade de São Paulo — UNICID.
+- Ensino superior completo.
+
+### Design de Mídias Digitais
+
+- Fatec Barueri.
 - 3º semestre.
 - Front-End, Java, UI/UX, Figma, acessibilidade, banco de dados e desenvolvimento de software.
 
